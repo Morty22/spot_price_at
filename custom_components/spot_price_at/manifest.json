@@ -1,0 +1,13 @@
+{
+  "domain": "spot_price_at",
+  "name": "Strom Spot AT",
+  "codeowners": ["@Morty22"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/Morty22/spot_price_at",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Morty22/spot_price_at/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

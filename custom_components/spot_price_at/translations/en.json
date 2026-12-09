@@ -1,0 +1,79 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up Strom Spot AT",
+        "description": "Enter your ENTSO-E token and tariff values. Prices in ct/kWh.",
+        "data": {
+          "name": "Name",
+          "provider_name": "Supplier (optional, display only)",
+          "api_token": "ENTSO-E API token",
+          "markup_net_ct_kwh": "Supplier markup (net)",
+          "grid_normal_gross_ct_kwh": "Grid fee normal (gross)",
+          "grid_snap_gross_ct_kwh": "Grid fee SNAP (gross)",
+          "vat_percent": "VAT",
+          "snap_enabled": "Use SNAP grid tariff",
+          "snap_start_month": "SNAP start month",
+          "snap_start_day": "SNAP start day",
+          "snap_end_month": "SNAP end month",
+          "snap_end_day": "SNAP end day",
+          "snap_start_hour": "SNAP start hour",
+          "snap_end_hour": "SNAP end hour (exclusive)"
+        },
+        "data_description": {
+          "markup_net_ct_kwh": "Supplier markup per kWh excluding VAT.",
+          "grid_normal_gross_ct_kwh": "Energy part of the grid fees incl. VAT.",
+          "api_token": "Free token from transparency.entsoe.eu."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Renew ENTSO-E token",
+        "description": "ENTSO-E rejected the stored token.",
+        "data": {
+          "api_token": "ENTSO-E API token"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "ENTSO-E rejected the token.",
+      "cannot_connect": "ENTSO-E is not reachable or returned no prices."
+    },
+    "abort": {
+      "already_configured": "Strom Spot AT is already configured.",
+      "reauth_successful": "Token updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Strom Spot AT options",
+        "description": "Change tariff values, e.g. after a supplier change. Prices in ct/kWh.",
+        "data": {
+          "name": "Name",
+          "provider_name": "Supplier (optional, display only)",
+          "api_token": "ENTSO-E API token",
+          "markup_net_ct_kwh": "Supplier markup (net)",
+          "grid_normal_gross_ct_kwh": "Grid fee normal (gross)",
+          "grid_snap_gross_ct_kwh": "Grid fee SNAP (gross)",
+          "vat_percent": "VAT",
+          "snap_enabled": "Use SNAP grid tariff",
+          "snap_start_month": "SNAP start month",
+          "snap_start_day": "SNAP start day",
+          "snap_end_month": "SNAP end month",
+          "snap_end_day": "SNAP end day",
+          "snap_start_hour": "SNAP start hour",
+          "snap_end_hour": "SNAP end hour (exclusive)"
+        },
+        "data_description": {
+          "markup_net_ct_kwh": "Supplier markup per kWh excluding VAT.",
+          "grid_normal_gross_ct_kwh": "Energy part of the grid fees incl. VAT.",
+          "api_token": "Leave empty to keep the stored token."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "ENTSO-E rejected the token.",
+      "cannot_connect": "ENTSO-E is not reachable or returned no prices."
+    }
+  }
+}

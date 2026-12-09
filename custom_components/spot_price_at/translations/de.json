@@ -1,0 +1,79 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Strom Spot AT einrichten",
+        "description": "ENTSO-E Token und Tarifwerte deines Lieferanten und Netzgebiets eintragen. Preise in ct/kWh.",
+        "data": {
+          "name": "Name",
+          "provider_name": "Anbieter (optional, nur zur Anzeige)",
+          "api_token": "ENTSO-E API Token",
+          "markup_net_ct_kwh": "Lieferanten-Aufschlag netto",
+          "grid_normal_gross_ct_kwh": "Netzgebühr normal brutto",
+          "grid_snap_gross_ct_kwh": "Netzgebühr SNAP brutto",
+          "vat_percent": "Umsatzsteuer",
+          "snap_enabled": "SNAP-Netztarif verwenden",
+          "snap_start_month": "SNAP Start Monat",
+          "snap_start_day": "SNAP Start Tag",
+          "snap_end_month": "SNAP Ende Monat",
+          "snap_end_day": "SNAP Ende Tag",
+          "snap_start_hour": "SNAP Start Stunde",
+          "snap_end_hour": "SNAP Ende Stunde (exklusiv)"
+        },
+        "data_description": {
+          "markup_net_ct_kwh": "Aufschlag des Lieferanten pro kWh ohne USt, z. B. 1,2 ct bei SteirerStrom Spot.",
+          "grid_normal_gross_ct_kwh": "Arbeitspreis-Anteil der Netzentgelte inkl. USt.",
+          "api_token": "Kostenloser Token von transparency.entsoe.eu."
+        }
+      },
+      "reauth_confirm": {
+        "title": "ENTSO-E Token erneuern",
+        "description": "Der gespeicherte Token wurde von ENTSO-E abgelehnt.",
+        "data": {
+          "api_token": "ENTSO-E API Token"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "ENTSO-E hat den Token abgelehnt.",
+      "cannot_connect": "ENTSO-E ist nicht erreichbar oder liefert keine Preise."
+    },
+    "abort": {
+      "already_configured": "Strom Spot AT ist bereits eingerichtet.",
+      "reauth_successful": "Token aktualisiert."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Strom Spot AT Optionen",
+        "description": "Tarifwerte ändern, z. B. nach einem Lieferantenwechsel oder neuen Netzentgelten. Preise in ct/kWh.",
+        "data": {
+          "name": "Name",
+          "provider_name": "Anbieter (optional, nur zur Anzeige)",
+          "api_token": "ENTSO-E API Token",
+          "markup_net_ct_kwh": "Lieferanten-Aufschlag netto",
+          "grid_normal_gross_ct_kwh": "Netzgebühr normal brutto",
+          "grid_snap_gross_ct_kwh": "Netzgebühr SNAP brutto",
+          "vat_percent": "Umsatzsteuer",
+          "snap_enabled": "SNAP-Netztarif verwenden",
+          "snap_start_month": "SNAP Start Monat",
+          "snap_start_day": "SNAP Start Tag",
+          "snap_end_month": "SNAP Ende Monat",
+          "snap_end_day": "SNAP Ende Tag",
+          "snap_start_hour": "SNAP Start Stunde",
+          "snap_end_hour": "SNAP Ende Stunde (exklusiv)"
+        },
+        "data_description": {
+          "markup_net_ct_kwh": "Aufschlag des Lieferanten pro kWh ohne USt, z. B. 1,2 ct bei SteirerStrom Spot.",
+          "grid_normal_gross_ct_kwh": "Arbeitspreis-Anteil der Netzentgelte inkl. USt.",
+          "api_token": "Leer lassen, um den gespeicherten Token zu behalten."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "ENTSO-E hat den Token abgelehnt.",
+      "cannot_connect": "ENTSO-E ist nicht erreichbar oder liefert keine Preise."
+    }
+  }
+}
